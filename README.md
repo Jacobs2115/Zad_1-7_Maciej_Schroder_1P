@@ -1,0 +1,1 @@
+# Zad_1-7_Maciej_Schroder_1P
